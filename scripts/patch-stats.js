@@ -40,7 +40,7 @@ async function main() {
   }
 
   const query = `query {
-    user(login: "IMROVOID") {
+    user(login: "itsROVOID") {
       contributionsCollection {
         totalCommitContributions
         restrictedContributionsCount
